@@ -1,0 +1,7 @@
+{
+  "name": "Gambia NCD Health Bot",
+  "description": "A multilingual AI health assistant for NCD prevention in The Gambia, supporting English, Mandinka, and Wolof.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
